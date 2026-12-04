@@ -1,0 +1,8 @@
+{
+  "name": "amadora",
+  "version": "0.1.0",
+  "description": "Amadora Network: feature one Network brand in each article you publish and earn backlinks to your site.",
+  "author": { "name": "Amadora", "url": "https://amadora.ai" },
+  "homepage": "https://network.amadora.ai",
+  "keywords": ["seo", "backlinks", "content", "geo"]
+}

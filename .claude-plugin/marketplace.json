@@ -1,0 +1,15 @@
+{
+  "name": "amadora",
+  "description": "Amadora Network for AI writing agents: one Network brand mention in each article, backlinks to your site in return.",
+  "owner": {
+    "name": "Amadora",
+    "url": "https://amadora.ai"
+  },
+  "plugins": [
+    {
+      "name": "amadora",
+      "source": "./amadora",
+      "description": "Amadora Network: feature one Network brand in each article you publish and earn backlinks to your site."
+    }
+  ]
+}

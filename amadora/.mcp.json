@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "amadora": { "type": "http", "url": "https://network.amadora.ai/mcp" }
+  }
+}
